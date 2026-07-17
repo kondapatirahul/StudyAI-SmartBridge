@@ -1,7 +1,7 @@
 # StudyAI – Smart AI Education Companion & Quiz Generator
 
 > **SmartBridge Internship Capstone Project**
-
+**Demo Link** : https://www.youtube.com/watch?v=hm4dpFqxsls&feature=youtu.be
 A production-ready full-stack web application that leverages AI to help students learn smarter through automated summaries, flashcards, quizzes, and personalized study plans.
 
 ## 🚀 Features
